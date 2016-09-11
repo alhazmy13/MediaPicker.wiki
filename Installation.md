@@ -1,5 +1,4 @@
-## Installation
-------
+
 **Maven**
 ```xml
 <dependency>
